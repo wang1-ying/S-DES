@@ -1,0 +1,9 @@
+S-DES Cross Test Summary Report
+========================================
+Total Cases: 20
+Passed Cases: 20
+Failed Cases: 0
+Duration: 0.0020 seconds
+Success Rate: 100.00%
+========================================
+

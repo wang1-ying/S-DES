@@ -1,0 +1,144 @@
+Cross-test detailed log
+Run time: Tue Oct  7 15:31:31 2025
+Cases: 20, Duration: 0.0020s
+
+Case 1: PASS
+  Key = 1000111011 | Plain = 00010101
+  Cipher_ref = 10000101
+  Cipher_alt = 10000101
+  Decrypt_alt(C_ref) = 00010101
+  Decrypt_ref(C_alt) = 00010101
+
+Case 2: PASS
+  Key = 1010010101 | Plain = 11010110
+  Cipher_ref = 00100000
+  Cipher_alt = 00100000
+  Decrypt_alt(C_ref) = 11010110
+  Decrypt_ref(C_alt) = 11010110
+
+Case 3: PASS
+  Key = 0111101001 | Plain = 11110010
+  Cipher_ref = 01001001
+  Cipher_alt = 01001001
+  Decrypt_alt(C_ref) = 11110010
+  Decrypt_ref(C_alt) = 11110010
+
+Case 4: PASS
+  Key = 0010110001 | Plain = 10000111
+  Cipher_ref = 11000101
+  Cipher_alt = 11000101
+  Decrypt_alt(C_ref) = 10000111
+  Decrypt_ref(C_alt) = 10000111
+
+Case 5: PASS
+  Key = 0000000000 | Plain = 01011111
+  Cipher_ref = 00011010
+  Cipher_alt = 00011010
+  Decrypt_alt(C_ref) = 01011111
+  Decrypt_ref(C_alt) = 01011111
+
+Case 6: PASS
+  Key = 1111100100 | Plain = 01100000
+  Cipher_ref = 10001111
+  Cipher_alt = 10001111
+  Decrypt_alt(C_ref) = 01100000
+  Decrypt_ref(C_alt) = 01100000
+
+Case 7: PASS
+  Key = 1001000111 | Plain = 00111011
+  Cipher_ref = 11011111
+  Cipher_alt = 11011111
+  Decrypt_alt(C_ref) = 00111011
+  Decrypt_ref(C_alt) = 00111011
+
+Case 8: PASS
+  Key = 0001000011 | Plain = 01100001
+  Cipher_ref = 11001010
+  Cipher_alt = 11001010
+  Decrypt_alt(C_ref) = 01100001
+  Decrypt_ref(C_alt) = 01100001
+
+Case 9: PASS
+  Key = 0110011010 | Plain = 00011001
+  Cipher_ref = 10011111
+  Cipher_alt = 10011111
+  Decrypt_alt(C_ref) = 00011001
+  Decrypt_ref(C_alt) = 00011001
+
+Case 10: PASS
+  Key = 0000101100 | Plain = 00011110
+  Cipher_ref = 00011110
+  Cipher_alt = 00011110
+  Decrypt_alt(C_ref) = 00011110
+  Decrypt_ref(C_alt) = 00011110
+
+Case 11: PASS
+  Key = 1100010001 | Plain = 00110110
+  Cipher_ref = 00011111
+  Cipher_alt = 00011111
+  Decrypt_alt(C_ref) = 00110110
+  Decrypt_ref(C_alt) = 00110110
+
+Case 12: PASS
+  Key = 1111101101 | Plain = 01100000
+  Cipher_ref = 11001110
+  Cipher_alt = 11001110
+  Decrypt_alt(C_ref) = 01100000
+  Decrypt_ref(C_alt) = 01100000
+
+Case 13: PASS
+  Key = 0001100101 | Plain = 01101001
+  Cipher_ref = 10010101
+  Cipher_alt = 10010101
+  Decrypt_alt(C_ref) = 01101001
+  Decrypt_ref(C_alt) = 01101001
+
+Case 14: PASS
+  Key = 0000110010 | Plain = 10011100
+  Cipher_ref = 01101111
+  Cipher_alt = 01101111
+  Decrypt_alt(C_ref) = 10011100
+  Decrypt_ref(C_alt) = 10011100
+
+Case 15: PASS
+  Key = 0000011100 | Plain = 10001101
+  Cipher_ref = 00100010
+  Cipher_alt = 00100010
+  Decrypt_alt(C_ref) = 10001101
+  Decrypt_ref(C_alt) = 10001101
+
+Case 16: PASS
+  Key = 1000001010 | Plain = 00010001
+  Cipher_ref = 10101000
+  Cipher_alt = 10101000
+  Decrypt_alt(C_ref) = 00010001
+  Decrypt_ref(C_alt) = 00010001
+
+Case 17: PASS
+  Key = 1100011101 | Plain = 11100110
+  Cipher_ref = 10000101
+  Cipher_alt = 10000101
+  Decrypt_alt(C_ref) = 11100110
+  Decrypt_ref(C_alt) = 11100110
+
+Case 18: PASS
+  Key = 0011000110 | Plain = 11000101
+  Cipher_ref = 10001101
+  Cipher_alt = 10001101
+  Decrypt_alt(C_ref) = 11000101
+  Decrypt_ref(C_alt) = 11000101
+
+Case 19: PASS
+  Key = 0011000001 | Plain = 00000110
+  Cipher_ref = 11111111
+  Cipher_alt = 11111111
+  Decrypt_alt(C_ref) = 00000110
+  Decrypt_ref(C_alt) = 00000110
+
+Case 20: PASS
+  Key = 1011010101 | Plain = 00111010
+  Cipher_ref = 10110111
+  Cipher_alt = 10110111
+  Decrypt_alt(C_ref) = 00111010
+  Decrypt_ref(C_alt) = 00111010
+
